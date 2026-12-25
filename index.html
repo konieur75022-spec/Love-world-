@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e94f86">
+  <meta name="description" content="Love World — des rencontres sans frontières.">
+  <title>Love World ❤️ — Des rencontres sans frontières</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Love World accueil"><span class="brand-heart">♥</span> LOVE WORLD</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#decouvrir">Découvrir</a><a href="#securite">Sécurité</a><a href="#inscription">Créer un compte</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">RENCONTRES • AMITIÉ • RELATION SÉRIEUSE</p>
+        <h1>L'amour n'a<br>pas de <span>frontières.</span></h1>
+        <p class="intro">Fais de belles rencontres avec des adultes du monde entier. Une nouvelle histoire peut commencer ici.</p>
+        <div class="actions">
+          <a class="btn primary" href="#inscription">Rejoindre Love World</a>
+          <a class="btn ghost" href="#decouvrir">Découvrir</a>
+        </div>
+        <p class="small-note">Réservé aux personnes de 18 ans et plus.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="heart-card"><span>♥</span><b>LOVE</b><small>connects us</small></div>
+        <div class="floating f1">🌍</div><div class="floating f2">💌</div><div class="floating f3">✨</div>
+      </div>
+    </section>
+
+    <section class="section" id="decouvrir">
+      <div class="section-heading"><p class="eyebrow">FAIS LE PREMIER PAS</p><h2>Découvre l'esprit Love World</h2><p>Voici des profils fictifs de démonstration. Aucun compte réel n'est encore connecté.</p></div>
+      <div class="profiles">
+        <article class="profile-card"><div class="avatar avatar-a">A</div><div class="profile-info"><h3>Amara, 24 ans</h3><p>🇸🇳 Sénégal · Aime les voyages</p><span class="demo-tag">Profil démo</span></div><button class="like-btn" data-name="Amara" aria-label="Aimer Amara">♡</button></article>
+        <article class="profile-card"><div class="avatar avatar-b">M</div><div class="profile-info"><h3>Michael, 26 ans</h3><p>🇫🇷 France · Musique et cinéma</p><span class="demo-tag">Profil démo</span></div><button class="like-btn" data-name="Michael" aria-label="Aimer Michael">♡</button></article>
+        <article class="profile-card"><div class="avatar avatar-c">L</div><div class="profile-info"><h3>Linda, 22 ans</h3><p>🇨🇲 Cameroun · Nature et lecture</p><span class="demo-tag">Profil démo</span></div><button class="like-btn" data-name="Linda" aria-label="Aimer Linda">♡</button></article>
+      </div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="feature-band" id="securite">
+      <div><p class="eyebrow">LE RESPECT AVANT TOUT</p><h2>Des rencontres plus sereines.</h2><p>Love World est pensé pour les adultes. La sécurité, le respect et la confidentialité feront partie des priorités dès la mise en place des vrais comptes.</p></div>
+      <ul><li>✓ Accès réservé aux 18 ans et plus</li><li>✓ Outils de blocage et de signalement à intégrer</li><li>✓ Protection des données à configurer avant lancement</li></ul>
+    </section>
+
+    <section class="signup section" id="inscription">
+      <div class="section-heading"><p class="eyebrow">BIENTÔT EN LIGNE</p><h2>Ta prochaine rencontre commence ici.</h2><p>Cette maquette ne crée pas encore de compte et ne collecte aucune donnée.</p></div>
+      <form id="demoForm" class="demo-form">
+        <label for="age">Confirme que tu as 18 ans ou plus</label>
+        <select id="age" required><option value="">Choisir une réponse</option><option value="yes">Oui, j'ai 18 ans ou plus</option><option value="no">Non</option></select>
+        <button class="btn primary" type="submit">Continuer</button>
+        <p id="formMessage" class="feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-heart">♥</span> LOVE WORLD</a><p>© <span id="year"></span> Love World · Maquette de démonstration</p><p class="footer-note">Pas encore de vrais profils, de messagerie ni de comptes utilisateurs.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
